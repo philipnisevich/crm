@@ -7,8 +7,8 @@ socials, address) is filled in by an agent using [Context.dev](https://docs.cont
 rather than typed by a human.
 
 This document is the build plan: decisions, data model, contracts, and phased
-delivery. Read it with [`AGENTS.md`](../AGENTS.md), [`design.md`](./design.md)
-and [`api.md`](./api.md).
+delivery. Read it with [`AGENTS.md`](../../AGENTS.md), [`design.md`](../design.md)
+and [`api.md`](../api.md).
 
 ---
 
